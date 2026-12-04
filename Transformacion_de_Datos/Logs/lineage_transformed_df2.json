@@ -1,0 +1,57 @@
+{
+  "recorrido": [
+    "Kaggle (CSV)",
+    "raw_df1 (SQLite)",
+    "extracted_df2 (SQLite)",
+    "transformed_df2 (Parquet)"
+  ],
+  "origen": "extracted_df2",
+  "base_de_datos": "C:\\Users\\jg480\\OneDrive\\Desktop\\Ing_de_datos/Ingesta_de_datos/Base_de_datos/base_datos.db",
+  "filas_origen": 10000,
+  "destino": "C:\\Users\\jg480\\OneDrive\\Desktop\\Ing_de_datos/Transformacion_de_Datos/Processed/transformed_df2.parquet",
+  "filas_destino": 10000,
+  "estrategia_carga": "sobrescribir (full refresh)",
+  "version_reglas": "v1",
+  "generado_en": "2026-11-24T10:21:10",
+  "trazabilidad": "_row_hash vincula cada fila con extracted_df1 y raw_df1",
+  "transformaciones": [
+    {
+      "paso": "3.1",
+      "descripcion": "Limpiar espacios en ['Location', 'Country']",
+      "filas_antes": 10000,
+      "filas_despues": 10000,
+      "filas_afectadas": 0
+    },
+    {
+      "paso": "3.2b",
+      "descripcion": "Convertir Date a datetime y eliminar nulos críticos",
+      "filas_antes": 10000,
+      "filas_despues": 10000,
+      "filas_afectadas": 0
+    },
+    {
+      "paso": "3.3",
+      "descripcion": "Eliminar duplicados exactos",
+      "filas_antes": 10000,
+      "filas_despues": 10000,
+      "filas_afectadas": 0
+    }
+  ],
+  "columnas_destino": {
+    "Date": "str",
+    "Location": "str",
+    "Country": "str",
+    "Temperature": "float64",
+    "CO2 Emissions": "float64",
+    "Sea Level Rise": "float64",
+    "Precipitation": "float64",
+    "Humidity": "float64",
+    "Wind Speed": "float64",
+    "_batch_id": "int64",
+    "_extracted_at": "str",
+    "_source_table": "str",
+    "_row_hash": "str",
+    "_transformed_at": "datetime64[us]",
+    "_transform_version": "str"
+  }
+}

@@ -1,0 +1,4 @@
+﻿paso,descripcion,filas_antes,filas_despues,filas_afectadas
+3.1,"Limpiar espacios en ['Location', 'Country']",10000,10000,0
+3.2b,Convertir Date a datetime y eliminar nulos críticos,10000,10000,0
+3.3,Eliminar duplicados exactos,10000,10000,0

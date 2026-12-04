@@ -1,0 +1,70 @@
+{
+  "recorrido": [
+    "Kaggle (CSV)",
+    "raw_df1 (SQLite)",
+    "extracted_df1 (SQLite)",
+    "transformed_df1 (Parquet)"
+  ],
+  "origen": "extracted_df1",
+  "base_de_datos": "C:\\Users\\jg480\\OneDrive\\Desktop\\Ing_de_datos/Ingesta_de_datos/Base_de_datos/base_datos.db",
+  "filas_origen": 10000,
+  "destino": "C:\\Users\\jg480\\OneDrive\\Desktop\\Ing_de_datos/Transformacion_de_Datos/Processed/transformed_df1.parquet",
+  "filas_destino": 10000,
+  "estrategia_carga": "sobrescribir (full refresh)",
+  "version_reglas": "v1",
+  "generado_en": "2026-11-24T10:13:26",
+  "trazabilidad": "_row_hash vincula cada fila con extracted_df1 y raw_df1",
+  "transformaciones": [
+    {
+      "paso": "3.1",
+      "descripcion": "Limpiar espacios en ['Region', 'Country', 'Crop_Type', 'Adaptation_Strategies']",
+      "filas_antes": 10000,
+      "filas_despues": 10000,
+      "filas_afectadas": 0
+    },
+    {
+      "paso": "3.2a",
+      "descripcion": "Average_Temperature_C nulo → 'Unknown'",
+      "filas_antes": 10000,
+      "filas_despues": 10000,
+      "filas_afectadas": 0
+    },
+    {
+      "paso": "3.2b",
+      "descripcion": "Eliminar filas sin Year, Country, Crop_Type",
+      "filas_antes": 10000,
+      "filas_despues": 10000,
+      "filas_afectadas": 0
+    },
+    {
+      "paso": "3.3",
+      "descripcion": "Eliminar duplicados exactos",
+      "filas_antes": 10000,
+      "filas_despues": 10000,
+      "filas_afectadas": 0
+    }
+  ],
+  "columnas_destino": {
+    "Year": "int64",
+    "Country": "str",
+    "Region": "str",
+    "Crop_Type": "str",
+    "Average_Temperature_C": "float64",
+    "Total_Precipitation_mm": "float64",
+    "CO2_Emissions_MT": "float64",
+    "Crop_Yield_MT_per_HA": "float64",
+    "Extreme_Weather_Events": "int64",
+    "Irrigation_Access_%": "float64",
+    "Pesticide_Use_KG_per_HA": "float64",
+    "Fertilizer_Use_KG_per_HA": "float64",
+    "Soil_Health_Index": "float64",
+    "Adaptation_Strategies": "str",
+    "Economic_Impact_Million_USD": "float64",
+    "_batch_id": "int64",
+    "_extracted_at": "str",
+    "_source_table": "str",
+    "_row_hash": "str",
+    "_transformed_at": "datetime64[us]",
+    "_transform_version": "str"
+  }
+}

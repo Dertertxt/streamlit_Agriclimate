@@ -1,0 +1,5 @@
+﻿paso,descripcion,filas_antes,filas_despues,filas_afectadas
+3.1,"Limpiar espacios en ['Region', 'Country', 'Crop_Type', 'Adaptation_Strategies']",10000,10000,0
+3.2a,Average_Temperature_C nulo → 'Unknown',10000,10000,0
+3.2b,"Eliminar filas sin Year, Country, Crop_Type",10000,10000,0
+3.3,Eliminar duplicados exactos,10000,10000,0

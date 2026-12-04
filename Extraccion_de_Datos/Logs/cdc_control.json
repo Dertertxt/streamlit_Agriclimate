@@ -1,0 +1,10 @@
+{
+  "ultimo_batch": 6,
+  "tabla_origen": "raw_df1",
+  "tabla_destino": "extracted_df1",
+  "ultima_extraccion": "2026-11-24T10:05:37",
+  "filas_leidas": 10000,
+  "filas_nuevas": 10000,
+  "filas_acumuladas": 10000,
+  "tipo": "full_load"
+}

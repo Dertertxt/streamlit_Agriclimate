@@ -1,0 +1,6 @@
+{"timestamp": "2026-11-07T12:13:47", "tabla_origen": "raw_df1", "tabla_destino": "extracted_df1", "filas_leidas": 10000, "filas_nuevas": 10000, "tipo": "full_load", "estado": "exitoso", "error": null}
+{"timestamp": "2026-11-07T12:22:37", "tabla_origen": "raw_df1", "tabla_destino": "extracted_df1", "filas_leidas": 10000, "filas_nuevas": 10000, "tipo": "full_load", "estado": "exitoso", "error": null}
+{"timestamp": "2026-11-07T19:37:26", "tabla_origen": "raw_df1", "tabla_destino": "extracted_df1", "filas_leidas": 10000, "filas_nuevas": 10000, "tipo": "full_load", "estado": "exitoso", "error": null}
+{"timestamp": "2026-11-24T09:27:53", "tabla_origen": "raw_df1", "tabla_destino": "extracted_df1", "filas_leidas": 10000, "filas_nuevas": 10000, "tipo": "full_load", "estado": "exitoso", "error": null}
+{"timestamp": "2026-11-24T09:36:40", "tabla_origen": "raw_df2", "tabla_destino": "extracted_df2", "filas_leidas": 10000, "filas_nuevas": 10000, "tipo": "full_load", "estado": "exitoso", "error": null}
+{"timestamp": "2026-11-24T10:05:37", "tabla_origen": "raw_df1", "tabla_destino": "extracted_df1", "filas_leidas": 10000, "filas_nuevas": 10000, "tipo": "full_load", "estado": "exitoso", "error": null}
